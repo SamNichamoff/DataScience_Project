@@ -9,6 +9,17 @@ Data was gathered from the bfs datqatest from R's psych package, which is widely
 
 ## Exploratory Data Analysis
 
+[EduOpenRplot.pdf](https://github.com/user-attachments/files/35892422/EduOpenRplot.pdf)
+
+[EduConscRplot.pdf](https://github.com/user-attachments/files/35892424/EduConscRplot.pdf)
+
+[EduExtraRplot.pdf](https://github.com/user-attachments/files/35892433/EduExtraRplot.pdf)
+
+[EduAgreeRplot.pdf](https://github.com/user-attachments/files/35892440/EduAgreeRplot.pdf)
+
+[EduNeuroRplot.pdf](https://github.com/user-attachments/files/35892443/EduNeuroRplot.pdf)
+
+
 I used exploratory data analysis to compare groups. When comparing Big Five personality scores across education levels, little variation was observed for any trait (Extraversion, Agreeableness, Conscientiousness, Neuroticism, and Openness). Average Neuroticism scores were lower at higher education levels, but by roughly a third of a point or less on the 6-point scale, which is small. Average Openness scores were higher at higher education levels, but again by roughly a third of a point or less on the 6-point scale. Overall, the group averages look fairly similar across education levels, suggesting that education level was only weakly related to Big Five scores (judged visually).
 
 
