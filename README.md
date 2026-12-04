@@ -9,7 +9,7 @@ Data was gathered from the bfs datqatest from R's psych package, which is widely
 
 ## Exploratory Data Analysis
 
-<img width="1029" height="623" alt="Screenshot 2026-12-04 at 4 20 56 PM" src="https://github.com/user-attachments/assets/eb0a600d-1ec4-4526-b464-935b0ecd7764" />
+<img width="500" height="500" alt="Screenshot 2026-12-04 at 4 20 56 PM" src="https://github.com/user-attachments/assets/eb0a600d-1ec4-4526-b464-935b0ecd7764" />
 
 <img width="1033" height="623" alt="Screenshot 2026-12-04 at 4 21 54 PM" src="https://github.com/user-attachments/assets/1ef1a899-7966-4b6d-b5e2-dfc0c14624d8" />
 
@@ -19,6 +19,7 @@ Data was gathered from the bfs datqatest from R's psych package, which is widely
 <img width="1031" height="625" alt="Screenshot 2026-12-04 at 4 24 40 PM" src="https://github.com/user-attachments/assets/617d5611-3e06-41dc-ad46-f9dee157c9f4" />
 
 <img width="1030" height="625" alt="Screenshot 2026-12-04 at 4 25 05 PM" src="https://github.com/user-attachments/assets/b3d59ab5-a339-4183-bb58-476c1f72b41a" />
+
 
 I used exploratory data analysis to compare groups. When comparing Big Five personality scores across education levels, little variation was observed for any OCEAN trait (Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism). Average Neuroticism scores were lower at higher education levels, but by roughly a third of a point or less on the 6-point scale, which is small. Average Openness scores were higher at higher education levels, but again by roughly a third of a point or less on the 6-point scale. Overall, the group averages look fairly similar across education levels, suggesting that education level was only weakly related to Big Five scores (judged visually).
 
