@@ -11,8 +11,9 @@ Data was gathered from the bfs datqatest from R's psych package, which is widely
 
 <img width="1029" height="623" alt="Screenshot 2026-12-04 at 4 20 56 PM" src="https://github.com/user-attachments/assets/eb0a600d-1ec4-4526-b464-935b0ecd7764" />
 
+<img width="1033" height="623" alt="Screenshot 2026-12-04 at 4 21 54 PM" src="https://github.com/user-attachments/assets/1ef1a899-7966-4b6d-b5e2-dfc0c14624d8" />
 
-[EduConscRplot.pdf](https://github.com/user-attachments/files/35892424/EduConscRplot.pdf)
+
 
 [EduExtraRplot.pdf](https://github.com/user-attachments/files/35892433/EduExtraRplot.pdf)
 
