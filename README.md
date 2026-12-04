@@ -9,7 +9,7 @@ Data was gathered from the bfs datqatest from R's psych package, which is widely
 
 ## Exploratory Data Analysis
 
-![Mean Extraversion by education level](EducationtoBFI/Extraversion.png)
+![Mean Extraversion by education level](EducationtoBFI/EduAgreeRplot.pdf)
 ![Mean Agreeableness by education level](EducationtoBFI/Agreeableness.png)
 ![Mean Conscientiousness by education level](EducationtoBFI/Conscientiousness.png)
 ![Mean Neuroticism by education level](EducationtoBFI/Neuroticism.png)
