@@ -9,7 +9,8 @@ Data was gathered from the bfs datqatest from R's psych package, which is widely
 
 ## Exploratory Data Analysis
 
-[EduOpenRplot.pdf](https://github.com/user-attachments/files/35892422/EduOpenRplot.pdf)
+<img width="1029" height="623" alt="Screenshot 2026-12-04 at 4 20 56 PM" src="https://github.com/user-attachments/assets/eb0a600d-1ec4-4526-b464-935b0ecd7764" />
+
 
 [EduConscRplot.pdf](https://github.com/user-attachments/files/35892424/EduConscRplot.pdf)
 
