@@ -14,14 +14,12 @@ Data was gathered from the bfs datqatest from R's psych package, which is widely
 <img width="1033" height="623" alt="Screenshot 2026-12-04 at 4 21 54 PM" src="https://github.com/user-attachments/assets/1ef1a899-7966-4b6d-b5e2-dfc0c14624d8" />
 
 
+<img width="1031" height="626" alt="Screenshot 2026-12-04 at 4 23 53 PM" src="https://github.com/user-attachments/assets/905817e6-4531-41c3-83bc-5f4bc405e041" />
 
-[EduExtraRplot.pdf](https://github.com/user-attachments/files/35892433/EduExtraRplot.pdf)
+<img width="1031" height="625" alt="Screenshot 2026-12-04 at 4 24 40 PM" src="https://github.com/user-attachments/assets/617d5611-3e06-41dc-ad46-f9dee157c9f4" />
 
-[EduAgreeRplot.pdf](https://github.com/user-attachments/files/35892440/EduAgreeRplot.pdf)
+<img width="1030" height="625" alt="Screenshot 2026-12-04 at 4 25 05 PM" src="https://github.com/user-attachments/assets/b3d59ab5-a339-4183-bb58-476c1f72b41a" />
 
-[EduNeuroRplot.pdf](https://github.com/user-attachments/files/35892443/EduNeuroRplot.pdf)
-
-
-I used exploratory data analysis to compare groups. When comparing Big Five personality scores across education levels, little variation was observed for any trait (Extraversion, Agreeableness, Conscientiousness, Neuroticism, and Openness). Average Neuroticism scores were lower at higher education levels, but by roughly a third of a point or less on the 6-point scale, which is small. Average Openness scores were higher at higher education levels, but again by roughly a third of a point or less on the 6-point scale. Overall, the group averages look fairly similar across education levels, suggesting that education level was only weakly related to Big Five scores (judged visually).
+I used exploratory data analysis to compare groups. When comparing Big Five personality scores across education levels, little variation was observed for any OCEAN trait (Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism). Average Neuroticism scores were lower at higher education levels, but by roughly a third of a point or less on the 6-point scale, which is small. Average Openness scores were higher at higher education levels, but again by roughly a third of a point or less on the 6-point scale. Overall, the group averages look fairly similar across education levels, suggesting that education level was only weakly related to Big Five scores (judged visually).
 
 
